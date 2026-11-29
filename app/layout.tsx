@@ -2,6 +2,7 @@ import "./globals.css";
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import { siteConfig } from "@/config/site";
+import { AdsterraExtras } from "@/components/steal-an-egg/AdsterraExtras";
 
 const googleAnalyticsId = "G-0CXCHGKN68";
 
@@ -54,6 +55,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body>
         {children}
+        <AdsterraExtras />
         <Script
           async
           src={`https://www.googletagmanager.com/gtag/js?id=${googleAnalyticsId}`}
