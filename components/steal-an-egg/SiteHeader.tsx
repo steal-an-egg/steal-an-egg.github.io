@@ -27,6 +27,7 @@ const navItems: NavItem[] = [
       { label: "Cosmic Egg", href: "/eggs/cosmic-egg/" },
       { label: "Stag Egg", href: "/eggs/stag-egg/" },
       { label: "Parasite Egg", href: "/eggs/parasite-egg/" },
+      { label: "Bounty Egg", href: "/eggs/bounty-egg/" },
     ],
   },
   {
@@ -74,6 +75,7 @@ const navItems: NavItem[] = [
     href: "/mutations/",
     children: [
       { label: "All Mutations", href: "/mutations/" },
+      { label: "Wanted Mutation", href: "/mutations/wanted/" },
       { label: "Maple Mutation", href: "/mutations/maple/" },
       { label: "Alien Mutation", href: "/mutations/alien/" },
       { label: "Musical Mutation", href: "/mutations/musical/" },
@@ -102,6 +104,7 @@ const navItems: NavItem[] = [
     href: "/updates/",
     children: [
       { label: "Latest Updates", href: "/updates/" },
+      { label: "Wrath of Krampus", href: "/updates/wrath-of-krampus/" },
       { label: "Turkey Takeover", href: "/updates/turkey-takeover/" },
       { label: "Frozen Awakening", href: "/updates/frozen-awakening/" },
       { label: "Black Market", href: "/updates/black-market-dealer/" },

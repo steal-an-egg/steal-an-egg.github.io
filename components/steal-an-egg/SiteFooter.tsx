@@ -62,6 +62,9 @@ const wikiLinks = [
   ["Alien Biome", "/updates/alien-biome/"],
   ["Fuse Machine", "/guide/fuse-machine/"],
   ["Value Calculator", "/calculator/value/"],
+  ["Wanted Mutation", "/mutations/wanted/"],
+  ["Bounty Egg", "/eggs/bounty-egg/"],
+  ["Wrath of Krampus", "/updates/wrath-of-krampus/"],
 ];
 
 export function SiteFooter() {

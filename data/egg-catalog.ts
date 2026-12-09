@@ -22,4 +22,5 @@ export const eggCatalog: readonly EggRecord[] = [
   { name: "Titan Temple eggs", source: "Titan Temple", kind: "Biome pool", href: "/guide/titan-temple/" },
   { name: "Monster Egg", source: "Monster Update shop", kind: "Store egg", href: "/updates/monster-update/" },
   { name: "Monstrous Egg", source: "Monster Chest", kind: "Chest reward", href: "/updates/monster-update/" },
+  { name: "Bounty Egg", source: "Gunner's Workbench", kind: "Store egg", href: "/eggs/bounty-egg/" },
 ];

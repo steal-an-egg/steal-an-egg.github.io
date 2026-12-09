@@ -110,6 +110,7 @@ export default function UpdatesPage() {
         { href: "/progression/", label: "Progression", description: "Review upgrades." },
         { href: "/progression/speed-treadmill/", label: "Speed & Treadmill", description: "Check movement changes." },
         { href: "/codes/", label: "Codes", description: "See current code status." },
+        { href: "/updates/wrath-of-krampus/", label: "Wrath of Krampus", description: "Upcoming Christmas World update." },
       ]}
       maxParagraphsPerSubsection={1}
       maxIntroParagraphs={2}
