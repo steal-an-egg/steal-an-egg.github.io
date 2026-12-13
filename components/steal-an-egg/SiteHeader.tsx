@@ -28,6 +28,7 @@ const navItems: NavItem[] = [
       { label: "Stag Egg", href: "/eggs/stag-egg/" },
       { label: "Parasite Egg", href: "/eggs/parasite-egg/" },
       { label: "Bounty Egg", href: "/eggs/bounty-egg/" },
+      { label: "Christmas Egg", href: "/eggs/christmas-egg/" },
     ],
   },
   {
@@ -58,6 +59,7 @@ const navItems: NavItem[] = [
     href: "/guide/",
     children: [
       { label: "Beginner Guide", href: "/guide/" },
+      { label: "Trading", href: "/guide/trading/" },
       { label: "Cosmic Eclipse", href: "/events/cosmic-eclipse/" },
       { label: "Fuse Machine", href: "/guide/fuse-machine/" },
       { label: "Divine Fusion", href: "/guide/divine-fusion/" },
@@ -75,6 +77,7 @@ const navItems: NavItem[] = [
     href: "/mutations/",
     children: [
       { label: "All Mutations", href: "/mutations/" },
+      { label: "Candycane Mutation", href: "/mutations/candycane/" },
       { label: "Wanted Mutation", href: "/mutations/wanted/" },
       { label: "Maple Mutation", href: "/mutations/maple/" },
       { label: "Alien Mutation", href: "/mutations/alien/" },

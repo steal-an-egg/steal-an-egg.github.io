@@ -23,4 +23,5 @@ export const eggCatalog: readonly EggRecord[] = [
   { name: "Monster Egg", source: "Monster Update shop", kind: "Store egg", href: "/updates/monster-update/" },
   { name: "Monstrous Egg", source: "Monster Chest", kind: "Chest reward", href: "/updates/monster-update/" },
   { name: "Bounty Egg", source: "Gunner's Workbench", kind: "Store egg", href: "/eggs/bounty-egg/" },
+  { name: "Christmas Egg", source: "Christmas World / Christmas Crate", kind: "Store egg", href: "/eggs/christmas-egg/" },
 ];
